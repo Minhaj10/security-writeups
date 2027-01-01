@@ -23,10 +23,13 @@ Commands I have used, grouped by purpose. Each has a one-line explanation in my 
 | `vim` | advance text editor |  |
 | `wget` | downloads file from the web | `wget https://assets.tryhackme.com/additional/linux-fundamentals/part3/myfile.txt` |
 | `scp` | secure copy.this command allows you to transfer files between two computers using the SSH protocol to provide both authentication and encryption. | `scp important.txt ubuntu@192.168.1.30:/home/ubuntu/transferred.txt` |
-| `ps` | shows running process |  |
+| `ps aux` | shows running process |  |
 | `top` | top gives you real-time statistics about the processes running on your system instead of a one-time view |  |
 | `kill` | kill any process.TO KILL PID 1123 COMMAN D>>>> | `kill 1123` |
 | `SYSTEMD` | FIRST PROCESS TO START |  |
+| `SIGTERM` | Kill the process, but allow it to do some cleanup tasks beforehand |  |
+| `SIGKILL` | Kill the process - doesn't do any cleanup after the fact |  |
+| `SIGSTOP` | Stop/suspend a process |  |
 
 ### From [[Linux Fundamentals]]
 
